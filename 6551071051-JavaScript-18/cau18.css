@@ -1,0 +1,23 @@
+/* Styles for factorial demo */
+:root{
+    font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{
+    background:#f7fafc;
+    color:#111;margin:0;
+    display:flex;align-items:center;
+    justify-content:center;height:100vh}
+.container{
+    background:#fff;
+    border:1px solid #e6edf3;
+    padding:24px;border-radius:8px;
+    max-width:560px;width:95%;
+    box-shadow:0 6px 18px rgba(22,33,62,0.06)}
+h1{font-size:20px;margin:0 0 12px}
+label{display:block;margin-bottom:6px}
+input[type=number]{width:120px;padding:8px;border:1px solid #cbd5e1;border-radius:6px}
+.controls{margin-top:12px}
+button{padding:8px 12px;border-radius:6px;border:0;background:#0b5cff;color:#fff;font-weight:600;cursor:pointer;margin-right:8px}
+button#clear{background:#6b7280}
+.output{margin-top:16px;padding:12px;border-radius:6px;background:#f1f5f9;border:1px dashed #e2e8f0;min-height:48px;white-space:pre-wrap}
+.note{font-size:12px;color:#475569;margin-top:12px}
+

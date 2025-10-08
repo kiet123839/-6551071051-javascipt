@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Máy tính lãi suất đơn </title>
+	<style>
+		body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; padding: 2rem; max-width: 700px; margin: auto; }
+		label { display:block; margin-top: .75rem }
+		input[type="number"] { width: 100%; padding: .5rem; font-size: 1rem }
+		button { margin-top: 1rem; padding: .5rem 1rem }
+		.result { margin-top: 1rem; padding: .75rem; background:#f4f4f7; border-radius:6px }
+		.muted { color: #666; font-size: .9rem }
+	</style>
+</head>
+<body>
+	<h1>Máy tính lãi suất đơn</h1>
+	<p class="muted">Nhập số tiền gốc, lãi suất hàng năm (phần trăm) và số năm.</p>
+
+	<form id="calcForm">
+		<label>Số tiền gốc
+			<input id="soTienGoc" type="number" step="0.1" min="0" required value="1000">
+		</label>
+		<label>Lãi suất hàng năm (%)
+			<input id="laiHangNam" type="number" step="0.01" required value="5">
+		</label>
+		<label>Số năm
+			<input id="soNam" type="number" step="1" min="0" required value="3">
+		</label>
+		<button type="submit">Tính</button>
+	</form>
+
+	<div id="output" class="result" aria-live="polite" hidden></div>
+
+	<script>
+		function tinhLaiDon(soTienGoc, laiHangNam, soNam) {
+			const soTien = Number(soTienGoc);
+			const lai = Number(laiHangNam);
+			const nam = Number(soNam);
+			if (!isFinite(soTien) || !isFinite(lai) || !isFinite(nam)) throw new TypeError('Các tham số phải là số');
+			const tienGocKhongAm = Math.max(0, soTien);
+			const namKhongAm = Math.max(0, nam);
+			const tong = tienGocKhongAm * (1 + (lai / 100) * namKhongAm);
+			return Math.round(tong * 100) / 100;
+		}
+
+		function dinhDangTien(amount) {
+			try {
+				return new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(amount);
+			} catch (e) {
+				return (Math.round(amount * 100) / 100).toFixed(2);
+			}
+		}
+
+		const form = document.getElementById('calcForm');
+		const output = document.getElementById('output');
+
+		form.addEventListener('submit', (ev) => {
+			ev.preventDefault();
+			const soTien = document.getElementById('soTienGoc').value;
+			const lai = document.getElementById('laiHangNam').value;
+			const nam = document.getElementById('soNam').value;
+			try {
+				const tong = tinhLaiDon(soTien, lai, nam);
+				output.hidden = false;
+				output.innerHTML = `<strong>Tổng tiền sau ${Math.max(0, Number(nam))} năm:</strong> ${dinhDangTien(tong)}`;
+			} catch (err) {
+				output.hidden = false;
+				output.innerHTML = `<span style="color:crimson">Lỗi: ${err.message}</span>`;
+			}
+		});
+	</script>
+</body>
+</html>
+

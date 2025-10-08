@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Toán hình trụ</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 16px; max-width: 600px; }
+    label { display:block; margin-top:8px; }
+    input[type="number"] { width:120px; }
+    button { margin-top:12px; margin-right:8px; }
+    pre { background:#f6f6f6; padding:12px; white-space:pre-wrap; }
+  </style>
+  <script src="cau16.js" defer></script>
+  <link rel="stylesheet" href="cau16.css">
+
+</head>
+<body>
+   
+ 
+  <h2>Hình trụ — Tính thể tích và diện tích toàn phần</h2>
+
+  <form id="form" onsubmit="return false;">
+    <label>
+      Bán kính (r):
+      <input id="radius" type="number" step="any" min="0" value="10">
+    </label>
+
+    <label>
+      Chiều cao (h):
+      <input id="height" type="number" step="any" min="0" value="15">
+    </label>
+
+   
+  </form>
+  
+  <button id="computeBtn">Tính thể tích</button>
+  <button id="set30Btn">Cập nhật chiều cao = 30</button>
+  <button id="resetBtn">Đặt lại</button>
+
+
+  <p>Kết quả</p>
+  <pre id="output"></pre>
+
+</body>
+
+</html>

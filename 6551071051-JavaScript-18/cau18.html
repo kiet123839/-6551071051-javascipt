@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Tính giai thừa (Math)</title>
+	<link rel="stylesheet" href="cau18.css">
+</head>
+<body>
+	<div class="container">
+		
+
+		<label for="n">Nhập số nguyên dương n:</label>
+		<input id="n" type="number" min="0" step="1" value="5" aria-label="Số nguyên dương n">
+
+		<div class="controls">
+			<button id="calc">Tính giai thừa</button>
+			<button id="clear">Xóa</button>
+		</div>
+
+		<div id="output" class="output" tabindex="0">Kết quả sẽ hiển thị ở đây.</div>
+
+		<p class="note">Lưu ý: chương trình dùng đối tượng <code>Math</code> để xử lý đầu vào (làm tròn, đảm bảo không âm, và giới hạn giá trị). Kết quả tính bằng <code>BigInt</code> để tránh tràn số cho n lớn.</p>
+	</div>
+
+	<script src="cau18.js"></script>
+</body>
+</html>
+

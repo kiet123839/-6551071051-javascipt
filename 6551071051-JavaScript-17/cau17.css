@@ -1,0 +1,12 @@
+/* Styles for cau17.html */
+body{font-family:Segoe UI,Arial,Helvetica,sans-serif;margin:20px}
+label{display:block;margin:8px 0}
+input[type=text]{padding:6px;width:260px}
+.output{margin-top:12px;padding:10px;border:1px solid #ddd;background:#f9f9f9}
+.hint{color:#555;font-size:0.95em}
+.row{margin-top:10px}
+
+/* small responsive tweak */
+@media (max-width:420px){
+	input[type=text]{width:100%}
+}

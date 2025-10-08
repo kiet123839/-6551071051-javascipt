@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đối tượng Student</title>
+</head>
+<body>
+  <h2>Thông tin sinh viên</h2>
+  <div id="output"></div>
+
+  <script>
+    // Định nghĩa đối tượng Student
+    let Student = {
+      Name: "Nguyễn Văn A",
+      NumberID: "SV001",
+      Gender: "Nam"
+    };
+
+    // In thông tin ra màn hình
+    document.getElementById("output").innerHTML =
+      "Họ tên: " + Student.Name + "<br>" +
+      "Mã số: " + Student.NumberID + "<br>" +
+      "Giới tính: " + Student.Gender;
+  </script>
+</body>
+</html>

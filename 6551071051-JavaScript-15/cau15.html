@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Ví dụ: User Object</title>
+	<style>
+		body{
+      font-family:Arial,Helvetica,sans-serif;padding:20px
+    }
+		.box{
+      background:#f6f8fb;padding:16px;
+      border-radius:8px;max-width:640px
+    }
+		pre{
+      background:#fff;padding:12px;
+      border-radius:6px;overflow:auto
+    }
+	</style>
+</head>
+<body>
+		<div class="box">
+			<h2>Đối tượng User</h2>
+			
+
+			<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+				<label> Name: <input id="nameInput" type="text" placeholder="Max" /></label>
+				<label> Age: <input id="ageInput" type="number" placeholder="20" style="width:80px" /></label>
+				<label> Surname: <input id="surnameInput" type="text" placeholder="Lee" /></label>
+			</div>
+
+			<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+				 <button id="nutTao">Tạo người dùng (a)</button>
+         <button id="nutThemHo">Thêm họ (b)</button>
+         <button id="nutCapNhatTuoi">Cập nhật tuổi (c)</button>
+         <button id="nutLamMoi">Làm mới</button>
+
+			</div>
+
+			<p><strong>a)</strong> Thông tin hiện tại của đối tượng:</p>
+			<pre id="initial">(chưa có dữ liệu)</pre>
+
+			<p><strong>b & c)</strong> Sau khi thay đổi:</p>
+			<pre id="updated">(chưa có dữ liệu)</pre>
+
+			<hr />
+			
+		</div>
+
+		<script src="cau15.js"></script>
+</body>
+</html>
+

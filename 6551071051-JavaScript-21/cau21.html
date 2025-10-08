@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Xác định thứ trong tuần</title>
+	
+</head>
+<body>
+	<h1>Xác định thứ trong tuần</h1>
+
+	<div>
+		<label for="nhapNgay">Chọn ngày:</label>
+		<input type="date" id="nhapNgay">
+		<button id="btnKiemTra">Kiểm tra</button>
+		
+	</div>
+
+	<div style="margin-top:12px">
+		<label for="chonViTri">Hiển thị kết quả ở:</label>
+		<select id="chonViTri">
+			<option value="main">Vị trí mặc định (bên dưới nút)</option>
+			
+		</select>
+	</div>
+
+    
+	<div id="ketQuaTren" class="placeholder" aria-live="polite"></div>
+
+	<div id="ketQua" class="output" aria-live="polite"></div>
+
+	<div id="ketQuaDuoi" class="placeholder" aria-live="polite"></div>
+
+	<script src="cau21.js"></script>
+</body>
+</html>
+

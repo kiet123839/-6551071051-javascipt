@@ -1,0 +1,28 @@
+
+body {
+
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: #f2f2f2;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+button:hover {
+  background-color: yellow; 
+}
+
+
+#output {
+  margin-top: 20px;
+  font-weight: bold;
+}
